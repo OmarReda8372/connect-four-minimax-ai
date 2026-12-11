@@ -1,0 +1,21 @@
+ROWS = 6
+COLS = 7
+CELL = 100
+TOP = 140
+BOTTOM = 30
+WIDTH = COLS * CELL
+HEIGHT = TOP + ROWS * CELL + BOTTOM
+FPS = 60
+AI_DELAY_MS = 300
+GRAVITY = 1.2
+
+# عمق البحث لكل مستوى (المستوى 1 عشوائي)
+LEVEL_DEPTH = {2: 2, 3: 4, 4: 5}
+
+BG = (25, 25, 35)
+BOARD = (30, 80, 200)
+EMPTY = (25, 25, 35)
+P1 = (220, 50, 50)
+P2 = (240, 210, 50)
+TEXT = (240, 240, 240)
+WIN = (255, 255, 255)
